@@ -14,7 +14,7 @@ import java.util.UUID;
 
 public final class OfficialServer {
     public static final String NAME = "In Brightest Day - Official Server";
-    public static final String IP = "168.100.161.33:25578";
+    public static final String IP = "212.117.170.68:25567";
     private static final String PREFIX = "brightestday:roster:";
     private static final int MAX_MEMBERS = 300;
 
