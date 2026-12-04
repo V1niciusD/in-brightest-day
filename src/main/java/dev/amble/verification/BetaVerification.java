@@ -77,13 +77,12 @@ public class BetaVerification {
         return IS_LOCAL.get();
     }
 
-    public static boolean isBetaLocked() {
-        return !FabricLoader.getInstance().isDevelopmentEnvironment() && isBuildOfficialBeta() && !BetaVerification.PREFS.isTokenValid();
-    }
-
         public static boolean isBetaLocked() {
         return false;
     }
+
+    public static void init() {
+        if (!isBetaLocked()) return;
 
         BetaPlayerLimitTracker.init();
 
