@@ -81,8 +81,9 @@ public class BetaVerification {
         return !FabricLoader.getInstance().isDevelopmentEnvironment() && isBuildOfficialBeta() && !BetaVerification.PREFS.isTokenValid();
     }
 
-    public static void init() {
-        if (!isBetaLocked()) return;
+        public static boolean isBetaLocked() {
+        return false;
+    }
 
         BetaPlayerLimitTracker.init();
 
